@@ -1,1 +1,1 @@
-soou o joao vitor e estou tentando aprender um pouco de programalçao 
+sou  o joao vitor e estou tentando aprender um pouco de programaçao 
