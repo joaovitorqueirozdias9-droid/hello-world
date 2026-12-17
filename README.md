@@ -1,2 +1,1 @@
-# hello-world
-Este repositório é para praticar o GitHub Flow
+soou o joao vitor e estou tentando aprender um pouco de programalçao 
